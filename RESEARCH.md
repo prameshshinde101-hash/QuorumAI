@@ -36,6 +36,19 @@ Adaptive probing used the fewest probes among the four route estimators. Testing
 
 Adaptive minus votes-only loss averaged −0.032. The paired standard error was 0.071, calculated from the standard deviation of the 500 within-case differences divided by √500. The approximate 95% interval of −0.171 to +0.107 includes zero. Adaptive probing used another 7.089 probe units per case. At these point estimates, spending more than 0.0045 decision units per probe unit erases the apparent saving.
 
+## Final-decision precision and recall
+
+These values are derived from the 500 synthetic cases above (197 incomplete, 303 complete); they are not a separate experiment. Treating an incomplete checkpoint as positive, TP is an incomplete checkpoint ultimately held, FP is a complete checkpoint held, and FN is an incomplete checkpoint approved. Precision = TP / (TP + FP); recall = TP / (TP + FN).
+
+| Method | TP | FP | FN | Precision | Recall | Direct checks |
+|---|---:|---:|---:|---:|---:|---:|
+| Adaptive | 194 | 24 | 3 | 89.0% | 98.5% | 264 |
+| Votes only + risk | 197 | 28 | 0 | 87.6% | 100.0% | 324 |
+| Majority vote | 162 | 40 | 35 | 80.2% | 82.2% | 0 |
+
+These are final policy outcomes, including direct verification, which reveals simulator truth perfectly. They are not pre-verification classifier scores or evidence of real-world performance. Adaptive used 60 fewer checks than votes-only but missed three incomplete checkpoints; the comparison is from one synthetic seed under the stated assumptions.
+
+
 ## What if every method gets exactly three rounds?
 
 The [short-budget comparison](agent_run/three_probe_benchmark.json) uses the same 500 cases and seeds. All four probing methods completed 1,500 rounds each. They masked different numbers of feeds, so their probe costs differ. The three-round limit is below the smallest budget used in training.

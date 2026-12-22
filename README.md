@@ -2,9 +2,11 @@
 
 **When five AI agents agree, how many independent sources did they actually check?**
 
-Five agents approve a training checkpoint. One file is missing. All five consulted the same stale inventory.
+In a controlled example: Five agents approve a training checkpoint. One file is missing. All five consulted the same stale inventory.
 
 QuorumAI is a local research lab for studying **false consensus in multi-agent systems**. It changes copies of evidence feeds, observes which agents change their votes, and estimates which sources each agent relies on. A separate decision model weighs the cost of trusting the vote against the cost of checking the files.
+
+**Evaluation status:** The benchmark is synthetic and the recorded agent example is controlled. No independent cases have been evaluated. See the [independent evaluation protocol](docs/independent-evaluation.md).
 
 [Research report](RESEARCH.md) · [Experiment guide](docs/experiments.md) · [Recorded agent trace](agent_run/shared_incomplete.json) · [Contributing](CONTRIBUTING.md) · [MIT license](LICENSE)
 
