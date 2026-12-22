@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.png binary
+*.command text eol=lf
+*.json text eol=lf
+agent_run/complete/* text eol=lf
+agent_run/incomplete/* text eol=lf
+Walkthrough.html linguist-generated=true

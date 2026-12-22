@@ -1,0 +1,51 @@
+{
+  "feeds": 5,
+  "votes": [
+    true,
+    true,
+    true,
+    false,
+    false
+  ],
+  "probes": [
+    {
+      "mask": [
+        0,
+        1
+      ],
+      "passed": [
+        false,
+        false,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "mask": [
+        0,
+        2
+      ],
+      "passed": [
+        false,
+        false,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "mask": [
+        1,
+        3
+      ],
+      "passed": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ]
+    }
+  ]
+}

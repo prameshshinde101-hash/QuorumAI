@@ -1,0 +1,37 @@
+# Local configuration, credentials and private runs
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.log
+/.runtime/
+/runs/
+/new-experiment/
+/alternate-run/
+*.gguf
+*.safetensors
+*.tar.gz
+*.zip
+
+# Local tooling and test output
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+.coverage*
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+node_modules/
+.playwright-cli/
+output/playwright/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

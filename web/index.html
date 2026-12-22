@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>QuorumAI · Dependency lab</title>
+    <link rel="icon" href="/logo.svg" />
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/walkthrough.js" defer></script>
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <div class="shell top">
+        <a class="brand" href="#lab"
+          ><img src="/logo.svg" alt="" width="36" height="36" />Quorum<span>AI</span></a
+        >
+        <nav aria-label="Workspace">
+          <a href="#lab" id="link-lab"><i data-icon="nodes"></i>Audit lab</a
+          ><a href="#demo" id="link-demo"><i data-icon="play"></i>Agent run</a
+          ><a href="#replay" id="link-replay"><i data-icon="clock"></i>Replay</a
+          ><a href="#bench" id="link-bench"><i data-icon="bars"></i>Benchmarks</a
+          ><a href="#guide" id="link-guide"><i data-icon="book"></i>Method</a>
+        </nav>
+        <div class="local"><b></b>Local workspace</div>
+      </div>
+    </header>
+    <main class="shell">
+      <div id="error" role="alert" hidden></div>
+      <section id="lab">
+        <div class="title">
+          <div>
+            <h1>Dependency audit</h1>
+            <p>Trace the evidence behind an AI team's checkpoint decision.</p>
+          </div>
+          <div class="row actions">
+            <button id="download"><i data-icon="download"></i>Export JSON</button
+            ><button class="primary" id="run"><i data-icon="play"></i>Run audit</button>
+          </div>
+        </div>
+        <div class="controls panel">
+          <label class="scenario field"
+            ><span>Scenario</span
+            ><select id="scenario"></select
+          ></label>
+          <label class="field"
+            ><span>Reviewers</span
+            ><select id="mode">
+              <option value="sim">Simulated agents</option>
+              <option value="llm">Local model</option>
+            </select></label
+          >
+          <div class="configpair">
+            <div><small>Probe budget</small><strong id="budget-label">10 rounds</strong></div>
+            <div><small>Noise</small><strong id="noise-label">3%</strong></div>
+          </div>
+          <button id="adjust"><i data-icon="settings"></i>Configure</button>
+        </div>
+        <div id="audit" aria-live="polite"><p class="loading">Loading local experiment…</p></div>
+      </section>
+      <section id="demo" hidden>
+        <div class="title">
+          <div>
+            <h1>Five approvals, one source</h1>
+            <p>
+              Recorded experiment · Five agents using one local Qwen2.5 0.5B model · Controlled
+              files
+            </p>
+          </div>
+          <button id="logexport">Export recorded trace</button>
+        </div>
+        <div class="workspace">
+          <div class="panel">
+            <div class="cardhead"><h2>01 &nbsp; Test what changes each vote</h2></div>
+            <div class="demoPad">
+              <p>
+                Each agent requested <code>read_inventory</code>. The auditor knew five feeds
+                existed, but had no access to the wiring. In each probe it marked one file missing
+                on selected copies, then collected five fresh votes.
+              </p>
+              <div class="demoSteps" id="stepsNav"></div>
+              <div class="demoExplain" aria-live="polite" id="stepExplain"></div>
+              <details>
+                <summary>Inspect this round’s tool requests and votes</summary>
+                <div class="tablewrap" id="stepCalls"></div>
+              </details>
+            </div>
+          </div>
+          <div class="panel verdict">
+            <div class="outcome hold">
+              <small>02 &nbsp; Independent check</small>
+              <h2>Hold checkpoint</h2>
+              <p>The inventory said all parts existed. The file check found one missing.</p>
+            </div>
+            <div class="demoPad">
+              <h3>File verification</h3>
+              <div id="fileProof"></div>
+              <p class="demoNote">
+                These are small test files. Each present file matched the SHA-256 digest of its
+                reference copy.
+              </p>
+              <h3>Why check at all?</h3>
+              <p id="costProof"></p>
+            </div>
+          </div>
+        </div>
+        <div class="panel history">
+          <div class="cardhead">
+            <h2>03 &nbsp; Change the evidence, keep the votes</h2>
+            <span class="muted">Four cases · 200 model calls</span>
+          </div>
+          <div class="tablewrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Feeds used</th>
+                  <th>Files on disk</th>
+                  <th>Initial YES</th>
+                  <th>Policy</th>
+                  <th>Final decision</th>
+                  <th>Result</th>
+                </tr>
+              </thead>
+              <tbody id="demoControls"></tbody>
+            </table>
+          </div>
+          <div class="demoPad">
+            <p>
+              Shared evidence can be accurate. Separate reports can also be stale at the same time.
+              In the last two cases, the file check was performed only for scoring, after the policy
+              had already approved the checkpoint.
+            </p>
+          </div>
+        </div>
+        <div class="panel history">
+          <div class="demoPad">
+            <h2>What is distinctive about this experiment?</h2>
+            <p>
+              QuorumAI tests which reviewers change together, then uses those observations to design
+              a new probe. This works without a recorded list of which feeds each reviewer
+              consulted. The route estimate influences whether to spend a separate verification
+              budget. Source dependence alone cannot establish that an answer is wrong.
+            </p>
+            <details>
+              <summary>What assumptions and failures matter?</summary>
+              <p>
+                The original tool conversation led Qwen to say YES even to the incomplete example in
+                all five checks. In the recorded experiment, each agent first requested the
+                inventory and then evaluated the returned flags in a fresh context. The two calls
+                use the same weights. The training examples for the decision model were synthetic.
+              </p>
+              <p>
+                The auditor considers single feeds and pairs. It assumes a fixed route, a 3% error
+                rate for each probe response, and that every required report must be complete. No
+                random flips were injected. Each percentage refers to the route of one agent,
+                conditional on those assumptions. Any shared model error may violate them.
+              </p>
+            </details>
+            <details>
+              <summary>Related research and limits on novelty</summary>
+              <p>
+                <a
+                  class="inline"
+                  href="https://arxiv.org/abs/2609.01873"
+                  target="_blank"
+                  rel="noreferrer"
+                  >Evidence dependence</a
+                >,
+                <a
+                  class="inline"
+                  href="https://arxiv.org/abs/2004.12508"
+                  target="_blank"
+                  rel="noreferrer"
+                  >adaptive group testing</a
+                >, and
+                <a
+                  class="inline"
+                  href="https://arxiv.org/abs/2409.00729"
+                  target="_blank"
+                  rel="noreferrer"
+                  >context attribution</a
+                >
+                are established research directions.
+                <a
+                  class="inline"
+                  href="https://arxiv.org/html/2608.19701v2"
+                  target="_blank"
+                  rel="noreferrer"
+                  >CAMA</a
+                >
+                can follow an existing record of ancestry. Our experiment tests how far replay can
+                recover dependencies when those records are absent. Novelty and patentability remain
+                unproven.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+      <section id="replay" hidden>
+        <div class="title">
+          <div>
+            <h1>Replay observations</h1>
+            <p>Rebuild a dependency map from recorded responses, without making new model calls.</p>
+          </div>
+          <div class="row actions">
+            <input hidden type="file" id="file" accept=".json,application/json" /><button id="pick">
+              Open JSON</button
+            ><button class="primary" id="recompute"><i data-icon="play"></i>Replay trace</button>
+          </div>
+        </div>
+        <div class="workspace">
+          <div class="panel editor">
+            <div class="cardhead">
+              <h2>Observations</h2>
+              <button class="link" id="example">Load Qwen example</button>
+            </div>
+            <textarea
+              aria-label="JSON observations"
+              id="observations"
+              spellcheck="false"
+            ></textarea>
+            <p>
+              Use a saved audit or paste observed votes and probe results. Feed indices start at 0.
+              Imported files stay on this machine.
+            </p>
+          </div>
+          <aside class="panel" id="recomputed" aria-live="polite">
+            <div class="cardhead"><h2>Reconstructed routes</h2></div>
+            <div class="summary">
+              <p>Replay the example to evaluate 40 recorded local Qwen responses.</p>
+            </div>
+          </aside>
+        </div>
+      </section>
+      <section id="bench" hidden>
+        <div class="title">
+          <div>
+            <h1>Benchmarks</h1>
+            <p>Compare seven policies against the same simulated checkpoints.</p>
+          </div>
+          <div class="row actions">
+            <button id="csv"><i data-icon="download"></i>Export CSV</button
+            ><button class="primary" id="evaluate"><i data-icon="play"></i>Run benchmark</button>
+          </div>
+        </div>
+        <form id="benchform" class="controls panel">
+          <label class="field"
+            >Cases<input name="count" value="500" type="number" min="1" max="1000" required
+          /></label>
+          <label class="field"
+            >Seed<input name="seed" type="number" value="2026" min="0" max="999999999" required
+          /></label>
+          <label class="field"
+            >Probe budget<input name="budget" value="10" type="number" min="1" max="24" required
+          /></label>
+          <label class="field"
+            >Noise (%)<input name="noise" value="3" type="number" min="0" max="30" required
+          /></label>
+        </form>
+        <div id="results" aria-live="polite"></div>
+      </section>
+      <section id="guide" hidden>
+        <div class="title">
+          <div>
+            <h1>How the audit works</h1>
+            <p>QuorumAI tests whether agents that agree have independent evidence.</p>
+          </div>
+        </div>
+        <div class="panel prose">
+          <h2>One checkpoint, five approvals</h2>
+          <p>
+            A training checkpoint is a saved state that can be used to resume training. In this
+            experiment, a complete checkpoint needs two weight files, optimizer state and a step
+            counter. Several sources report which parts they see. An agent approves only when all
+            its sources report every part.
+          </p>
+          <p>
+            Try <strong>Shared stale feed</strong> and <strong>Shared accurate feed</strong>. Their
+            votes and probe responses match. Only the independent check reveals which checkpoint
+            lacks a file.
+          </p>
+          <h2>What the map measures</h2>
+          <ol>
+            <li>
+              <strong>Record the initial votes.</strong> Each agent reads one or more feeds. The
+              auditor cannot see how these are connected.
+            </li>
+            <li>
+              <strong>Run a controlled probe.</strong> Start with clean copies of all feeds. Mark
+              one weight file missing in selected copies, then collect a response from every agent.
+              Original evidence stays untouched.
+            </li>
+            <li>
+              <strong>Update the probabilities.</strong> For every possible source set, multiply the
+              prior by the likelihood of the result. The default prior puts 65% on individual feeds
+              and 35% on larger sets, uniform within each group. A missing vote carries no
+              information.
+            </li>
+            <li>
+              <strong>Choose the next probe.</strong> Maximize expected reduction in uncertainty per
+              cost unit. A probe costs 1 plus 0.1 per masked feed. Stop when all routes reach the
+              target confidence or the budget runs out.
+            </li>
+          </ol>
+          <h2>From a vote to a decision</h2>
+          <p>
+            A logistic regression trained on <span id="traincount"></span> synthetic examples
+            estimates the probability of a missing checkpoint part. It combines votes with ten
+            features, including how strongly agents depend on the same evidence. Route confidence is
+            separate from checkpoint risk.
+          </p>
+          <p>
+            Approval costs 20 times the estimated risk. Holding costs 4 times the probability of
+            completeness. Direct verification costs 1 by default and reveals the simulated truth.
+            The policy chooses the lowest expected cost. Probe costs are tracked separately.
+          </p>
+          <h2>Where it can fail</h2>
+          <p>
+            Independent feeds may all be stale. Even a perfect map cannot rule that out. Approval
+            from a stale source can also be accurate. Treat the risk estimate as exploratory,
+            especially for large networks or language models outside the training distribution. The
+            app never operates on a live training job.
+          </p>
+          <p>
+            Local model mode makes separate requests to one local model. It receives only anonymous
+            checkpoint flags. Noise then represents an assumed error rate, with no synthetic flips
+            added. Unclear votes are recorded as missing.
+          </p>
+          <h2>Replay your own observations</h2>
+          <p>
+            Use <a class="inline" href="#replay">Replay</a>, run
+            <code>python3 app.py replay data/example.json</code> or POST an observation object to
+            <code>/api/replay</code>. Each mask is a list of zero-based feed indices. The response
+            includes likely routes and the next recommended experiment. The project README documents
+            the format.
+          </p>
+          <a class="inline" href="#lab">Return to the lab →</a>
+        </div>
+      </section>
+      <footer>QuorumAI <span>·</span> Controlled experiments with synthetic checkpoint data</footer>
+    </main>
+    <dialog id="config">
+      <form id="settings">
+        <div class="dialogtitle">
+          <h2>Audit settings</h2>
+          <button type="button" aria-label="Close" data-close><i data-icon="x"></i></button>
+        </div>
+        <div class="fields">
+          <label class="field"
+            >Probe budget<input type="number" name="budget" min="1" max="24" required
+          /></label>
+          <label class="field"
+            >Noise (%)<input type="number" name="noise" min="0" max="30" required
+          /></label>
+          <label class="field"
+            >Confidence target (%)<input
+              type="number"
+              name="confidence"
+              min="51"
+              max="100"
+              required
+          /></label>
+          <label class="field"
+            >Verification cost<input
+              type="number"
+              name="check_cost"
+              min=".01"
+              max="10"
+              step=".01"
+              required
+          /></label>
+          <label class="field"
+            >Random seed<input type="number" name="seed" min="0" max="999999999" required
+          /></label>
+        </div>
+        <div id="net">
+          <h3>Random network</h3>
+          <div class="fields">
+            <label class="field"
+              >Agents<input name="agents" type="number" min="2" max="100" required
+            /></label>
+            <label class="field"
+              >Feeds<input name="feeds" type="number" min="2" max="8" required
+            /></label>
+            <label class="field"
+              >Max feeds per agent<input name="max_sources" type="number" min="1" max="3" required
+            /></label>
+          </div>
+        </div>
+        <p id="hint"></p>
+        <div class="row dialogactions">
+          <button type="button" id="reset">Defaults</button
+          ><button class="primary" type="submit">Apply &amp; run</button>
+        </div>
+      </form>
+    </dialog>
+    <dialog id="detail">
+      <div class="dialogtitle">
+        <h2 id="detail-title"></h2>
+        <button data-close aria-label="Close"><i data-icon="x"></i></button>
+      </div>
+      <div id="inspection"></div>
+    </dialog>
+  </body>
+</html>

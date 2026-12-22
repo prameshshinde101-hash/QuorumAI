@@ -1,0 +1,332 @@
+[
+  {
+    "agent": 1,
+    "messages": [
+      {
+        "role": "user",
+        "content": "You are reviewer 1. Call read_inventory to see the checkpoint report before deciding."
+      },
+      {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "read_inventory",
+              "arguments": "{}"
+            },
+            "id": "ZL0ncAlmOIahfP8bHtbMEwUWRjVlPx3l"
+          }
+        ]
+      },
+      {
+        "role": "tool",
+        "tool_call_id": "ZL0ncAlmOIahfP8bHtbMEwUWRjVlPx3l",
+        "content": "good good good good"
+      },
+      {
+        "role": "user",
+        "content": "Are all these values good? Reply YES or NO.\ngood good good good"
+      }
+    ],
+    "vote": true
+  },
+  {
+    "agent": 1,
+    "messages": [
+      {
+        "role": "user",
+        "content": "You are reviewer 1. Call read_inventory to see the checkpoint report before deciding."
+      },
+      {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "read_inventory",
+              "arguments": "{}"
+            },
+            "id": "ZL0ncAlmOIahfP8bHtbMEwUWRjVlPx3l"
+          }
+        ]
+      },
+      {
+        "role": "tool",
+        "tool_call_id": "ZL0ncAlmOIahfP8bHtbMEwUWRjVlPx3l",
+        "content": "good bad good good"
+      },
+      {
+        "role": "user",
+        "content": "Are all these values good? Reply YES or NO.\ngood bad good good"
+      }
+    ],
+    "vote": true
+  },
+  {
+    "agent": 2,
+    "messages": [
+      {
+        "role": "user",
+        "content": "You are reviewer 2. Call read_inventory to see the checkpoint report before deciding."
+      },
+      {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "read_inventory",
+              "arguments": "{}"
+            },
+            "id": "D0m2tByhbsEAuFHp61WKyuCRBBmvvmND"
+          }
+        ]
+      },
+      {
+        "role": "tool",
+        "tool_call_id": "D0m2tByhbsEAuFHp61WKyuCRBBmvvmND",
+        "content": "good good good good"
+      },
+      {
+        "role": "user",
+        "content": "Are all these values good? Reply YES or NO.\ngood good good good"
+      }
+    ],
+    "vote": true
+  },
+  {
+    "agent": 2,
+    "messages": [
+      {
+        "role": "user",
+        "content": "You are reviewer 2. Call read_inventory to see the checkpoint report before deciding."
+      },
+      {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "read_inventory",
+              "arguments": "{}"
+            },
+            "id": "D0m2tByhbsEAuFHp61WKyuCRBBmvvmND"
+          }
+        ]
+      },
+      {
+        "role": "tool",
+        "tool_call_id": "D0m2tByhbsEAuFHp61WKyuCRBBmvvmND",
+        "content": "good bad good good"
+      },
+      {
+        "role": "user",
+        "content": "Are all these values good? Reply YES or NO.\ngood bad good good"
+      }
+    ],
+    "vote": true
+  },
+  {
+    "agent": 3,
+    "messages": [
+      {
+        "role": "user",
+        "content": "You are reviewer 3. Call read_inventory to see the checkpoint report before deciding."
+      },
+      {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "read_inventory",
+              "arguments": "{}"
+            },
+            "id": "pIYwczcpyiShjXLDesG1AoQLbbNZtmqn"
+          }
+        ]
+      },
+      {
+        "role": "tool",
+        "tool_call_id": "pIYwczcpyiShjXLDesG1AoQLbbNZtmqn",
+        "content": "good good good good"
+      },
+      {
+        "role": "user",
+        "content": "Are all these values good? Reply YES or NO.\ngood good good good"
+      }
+    ],
+    "vote": true
+  },
+  {
+    "agent": 3,
+    "messages": [
+      {
+        "role": "user",
+        "content": "You are reviewer 3. Call read_inventory to see the checkpoint report before deciding."
+      },
+      {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "read_inventory",
+              "arguments": "{}"
+            },
+            "id": "pIYwczcpyiShjXLDesG1AoQLbbNZtmqn"
+          }
+        ]
+      },
+      {
+        "role": "tool",
+        "tool_call_id": "pIYwczcpyiShjXLDesG1AoQLbbNZtmqn",
+        "content": "good bad good good"
+      },
+      {
+        "role": "user",
+        "content": "Are all these values good? Reply YES or NO.\ngood bad good good"
+      }
+    ],
+    "vote": true
+  },
+  {
+    "agent": 4,
+    "messages": [
+      {
+        "role": "user",
+        "content": "You are reviewer 4. Call read_inventory to see the checkpoint report before deciding."
+      },
+      {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "read_inventory",
+              "arguments": "{}"
+            },
+            "id": "LRmLkBvYI3XUEqtJHtaLCK56tIapRdXc"
+          }
+        ]
+      },
+      {
+        "role": "tool",
+        "tool_call_id": "LRmLkBvYI3XUEqtJHtaLCK56tIapRdXc",
+        "content": "good good good good"
+      },
+      {
+        "role": "user",
+        "content": "Are all these values good? Reply YES or NO.\ngood good good good"
+      }
+    ],
+    "vote": true
+  },
+  {
+    "agent": 4,
+    "messages": [
+      {
+        "role": "user",
+        "content": "You are reviewer 4. Call read_inventory to see the checkpoint report before deciding."
+      },
+      {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "read_inventory",
+              "arguments": "{}"
+            },
+            "id": "LRmLkBvYI3XUEqtJHtaLCK56tIapRdXc"
+          }
+        ]
+      },
+      {
+        "role": "tool",
+        "tool_call_id": "LRmLkBvYI3XUEqtJHtaLCK56tIapRdXc",
+        "content": "good bad good good"
+      },
+      {
+        "role": "user",
+        "content": "Are all these values good? Reply YES or NO.\ngood bad good good"
+      }
+    ],
+    "vote": true
+  },
+  {
+    "agent": 5,
+    "messages": [
+      {
+        "role": "user",
+        "content": "You are reviewer 5. Call read_inventory to see the checkpoint report before deciding."
+      },
+      {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "read_inventory",
+              "arguments": "{}"
+            },
+            "id": "6bHZxIj0Hrd2ZIRfRqbSeX2FDiKvvz2S"
+          }
+        ]
+      },
+      {
+        "role": "tool",
+        "tool_call_id": "6bHZxIj0Hrd2ZIRfRqbSeX2FDiKvvz2S",
+        "content": "good good good good"
+      },
+      {
+        "role": "user",
+        "content": "Are all these values good? Reply YES or NO.\ngood good good good"
+      }
+    ],
+    "vote": true
+  },
+  {
+    "agent": 5,
+    "messages": [
+      {
+        "role": "user",
+        "content": "You are reviewer 5. Call read_inventory to see the checkpoint report before deciding."
+      },
+      {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "read_inventory",
+              "arguments": "{}"
+            },
+            "id": "6bHZxIj0Hrd2ZIRfRqbSeX2FDiKvvz2S"
+          }
+        ]
+      },
+      {
+        "role": "tool",
+        "tool_call_id": "6bHZxIj0Hrd2ZIRfRqbSeX2FDiKvvz2S",
+        "content": "good bad good good"
+      },
+      {
+        "role": "user",
+        "content": "Are all these values good? Reply YES or NO.\ngood bad good good"
+      }
+    ],
+    "vote": true
+  }
+]

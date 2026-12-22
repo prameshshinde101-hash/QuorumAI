@@ -1,0 +1,16 @@
+name: Experiment or feature
+description: Suggest a new experiment, comparison or change.
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: What question or problem would this address?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: How could we test the change?
+      description: A small example, a baseline or a measurable outcome helps.
+    validations:
+      required: true

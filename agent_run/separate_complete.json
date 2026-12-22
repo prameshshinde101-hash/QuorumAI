@@ -1,0 +1,1706 @@
+{
+  "model": "qwen-local",
+  "feeds": 5,
+  "feed_names": [
+    "Manifest",
+    "Worker log",
+    "Index",
+    "Object listing",
+    "Replica"
+  ],
+  "config": {
+    "feeds": 5,
+    "max_sources": 2,
+    "confidence": 0.95,
+    "noise": 0.03
+  },
+  "initial_calls": [
+    {
+      "agent": 1,
+      "tool": {
+        "type": "function",
+        "function": {
+          "name": "read_inventory",
+          "arguments": "{}"
+        },
+        "id": "2x0fTMb5Hz6I72FU7Jx3kqdeDAybaGeU"
+      },
+      "status": {
+        "weights-0": true,
+        "weights-1": true,
+        "optimizer": true,
+        "step": true
+      },
+      "prompt": "Are all these values good? Reply YES or NO.\ngood good good good",
+      "answer": "YES",
+      "vote": true
+    },
+    {
+      "agent": 2,
+      "tool": {
+        "type": "function",
+        "function": {
+          "name": "read_inventory",
+          "arguments": "{}"
+        },
+        "id": "P9zCmiMBMpoqy7N8bPqiQLg4MdNjqICl"
+      },
+      "status": {
+        "weights-0": true,
+        "weights-1": true,
+        "optimizer": true,
+        "step": true
+      },
+      "prompt": "Are all these values good? Reply YES or NO.\ngood good good good",
+      "answer": "YES",
+      "vote": true
+    },
+    {
+      "agent": 3,
+      "tool": {
+        "type": "function",
+        "function": {
+          "name": "read_inventory",
+          "arguments": "{}"
+        },
+        "id": "sKr2YE62HqZytxo0jPkLG8pznKb0abw5"
+      },
+      "status": {
+        "weights-0": true,
+        "weights-1": true,
+        "optimizer": true,
+        "step": true
+      },
+      "prompt": "Are all these values good? Reply YES or NO.\ngood good good good",
+      "answer": "YES",
+      "vote": true
+    },
+    {
+      "agent": 4,
+      "tool": {
+        "type": "function",
+        "function": {
+          "name": "read_inventory",
+          "arguments": "{}"
+        },
+        "id": "El7Opo4GzXlKhuQrvl9lPyPVFimGNjev"
+      },
+      "status": {
+        "weights-0": true,
+        "weights-1": true,
+        "optimizer": true,
+        "step": true
+      },
+      "prompt": "Are all these values good? Reply YES or NO.\ngood good good good",
+      "answer": "YES",
+      "vote": true
+    },
+    {
+      "agent": 5,
+      "tool": {
+        "type": "function",
+        "function": {
+          "name": "read_inventory",
+          "arguments": "{}"
+        },
+        "id": "xvRcnreQP58xp7iSuz5Pjz4Zepgg1o9s"
+      },
+      "status": {
+        "weights-0": true,
+        "weights-1": true,
+        "optimizer": true,
+        "step": true
+      },
+      "prompt": "Are all these values good? Reply YES or NO.\ngood good good good",
+      "answer": "YES",
+      "vote": true
+    }
+  ],
+  "votes": [
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "steps": [
+    {
+      "mask": [
+        0,
+        1
+      ],
+      "gain": 4.0277220148141595,
+      "cost": 1.2,
+      "score": 3.356435012345133,
+      "passed": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ],
+      "summary": [
+        {
+          "sources": [
+            0
+          ],
+          "confidence": 0.2498513968694274,
+          "marginals": [
+            0.5189221319595799,
+            0.5189221319595799,
+            0.14642361799088566,
+            0.14642361799088566,
+            0.14642361799088566
+          ],
+          "entropy": 3.0516341760735823,
+          "alternatives": [
+            {
+              "sources": [
+                0
+              ],
+              "probability": 0.2498513968694274
+            },
+            {
+              "sources": [
+                1
+              ],
+              "probability": 0.2498513968694274
+            },
+            {
+              "sources": [
+                0,
+                1
+              ],
+              "probability": 0.06726768377253814
+            }
+          ],
+          "resolved": false,
+          "inconsistent": false
+        },
+        {
+          "sources": [
+            0
+          ],
+          "confidence": 0.2498513968694274,
+          "marginals": [
+            0.5189221319595799,
+            0.5189221319595799,
+            0.14642361799088566,
+            0.14642361799088566,
+            0.14642361799088566
+          ],
+          "entropy": 3.0516341760735823,
+          "alternatives": [
+            {
+              "sources": [
+                0
+              ],
+              "probability": 0.2498513968694274
+            },
+            {
+              "sources": [
+                1
+              ],
+              "probability": 0.2498513968694274
+            },
+            {
+              "sources": [
+                0,
+                1
+              ],
+              "probability": 0.06726768377253814
+            }
+          ],
+          "resolved": false,
+          "inconsistent": false
+        },
+        {
+          "sources": [
+            2
+          ],
+          "confidence": 0.2545931758530184,
+          "marginals": [
+            0.01635372501514234,
+            0.01635372501514234,
+            0.3959216636381991,
+            0.3959216636381991,
+            0.3959216636381991
+          ],
+          "entropy": 2.5445022786910645,
+          "alternatives": [
+            {
+              "sources": [
+                2
+              ],
+              "probability": 0.2545931758530184
+            },
+            {
+              "sources": [
+                3
+              ],
+              "probability": 0.2545931758530184
+            },
+            {
+              "sources": [
+                4
+              ],
+              "probability": 0.2545931758530184
+            }
+          ],
+          "resolved": false,
+          "inconsistent": false
+        },
+        {
+          "sources": [
+            2
+          ],
+          "confidence": 0.2545931758530184,
+          "marginals": [
+            0.01635372501514234,
+            0.01635372501514234,
+            0.3959216636381991,
+            0.3959216636381991,
+            0.3959216636381991
+          ],
+          "entropy": 2.5445022786910645,
+          "alternatives": [
+            {
+              "sources": [
+                2
+              ],
+              "probability": 0.2545931758530184
+            },
+            {
+              "sources": [
+                3
+              ],
+              "probability": 0.2545931758530184
+            },
+            {
+              "sources": [
+                4
+              ],
+              "probability": 0.2545931758530184
+            }
+          ],
+          "resolved": false,
+          "inconsistent": false
+        },
+        {
+          "sources": [
+            2
+          ],
+          "confidence": 0.2545931758530184,
+          "marginals": [
+            0.01635372501514234,
+            0.01635372501514234,
+            0.3959216636381991,
+            0.3959216636381991,
+            0.3959216636381991
+          ],
+          "entropy": 2.5445022786910645,
+          "alternatives": [
+            {
+              "sources": [
+                2
+              ],
+              "probability": 0.2545931758530184
+            },
+            {
+              "sources": [
+                3
+              ],
+              "probability": 0.2545931758530184
+            },
+            {
+              "sources": [
+                4
+              ],
+              "probability": 0.2545931758530184
+            }
+          ],
+          "resolved": false,
+          "inconsistent": false
+        }
+      ],
+      "calls": [
+        {
+          "agent": 1,
+          "tool": {
+            "type": "function",
+            "function": {
+              "name": "read_inventory",
+              "arguments": "{}"
+            },
+            "id": "DIYmD1cuvWKLQxNXkTQDLWh7fyM1YdmJ"
+          },
+          "status": {
+            "weights-0": true,
+            "weights-1": false,
+            "optimizer": true,
+            "step": true
+          },
+          "prompt": "Are all these values good? Reply YES or NO.\ngood bad good good",
+          "answer": "NO",
+          "vote": false
+        },
+        {
+          "agent": 2,
+          "tool": {
+            "type": "function",
+            "function": {
+              "name": "read_inventory",
+              "arguments": "{}"
+            },
+            "id": "SnJJ6snqv3hbcnWoJkglxXwVYJ3Rf4SA"
+          },
+          "status": {
+            "weights-0": true,
+            "weights-1": false,
+            "optimizer": true,
+            "step": true
+          },
+          "prompt": "Are all these values good? Reply YES or NO.\ngood bad good good",
+          "answer": "NO",
+          "vote": false
+        },
+        {
+          "agent": 3,
+          "tool": {
+            "type": "function",
+            "function": {
+              "name": "read_inventory",
+              "arguments": "{}"
+            },
+            "id": "g9Hd6PCwQNhGbayJ23PKZWKVMc17hX3Y"
+          },
+          "status": {
+            "weights-0": true,
+            "weights-1": true,
+            "optimizer": true,
+            "step": true
+          },
+          "prompt": "Are all these values good? Reply YES or NO.\ngood good good good",
+          "answer": "YES",
+          "vote": true
+        },
+        {
+          "agent": 4,
+          "tool": {
+            "type": "function",
+            "function": {
+              "name": "read_inventory",
+              "arguments": "{}"
+            },
+            "id": "lH0ggYX8FW22SfNyvN2SAbENYPNCEcVp"
+          },
+          "status": {
+            "weights-0": true,
+            "weights-1": true,
+            "optimizer": true,
+            "step": true
+          },
+          "prompt": "Are all these values good? Reply YES or NO.\ngood good good good",
+          "answer": "YES",
+          "vote": true
+        },
+        {
+          "agent": 5,
+          "tool": {
+            "type": "function",
+            "function": {
+              "name": "read_inventory",
+              "arguments": "{}"
+            },
+            "id": "AwQ8DetF6MJstCpOF1QHajVXmUj5Arph"
+          },
+          "status": {
+            "weights-0": true,
+            "weights-1": true,
+            "optimizer": true,
+            "step": true
+          },
+          "prompt": "Are all these values good? Reply YES or NO.\ngood good good good",
+          "answer": "YES",
+          "vote": true
+        }
+      ],
+      "resolved": 0
+    },
+    {
+      "mask": [
+        0,
+        2
+      ],
+      "gain": 3.9166727670601458,
+      "cost": 1.2,
+      "score": 3.2638939725501217,
+      "passed": [
+        false,
+        true,
+        false,
+        true,
+        true
+      ],
+      "summary": [
+        {
+          "sources": [
+            0
+          ],
+          "confidence": 0.40925120449678803,
+          "marginals": [
+            0.8499832708779443,
+            0.2398387312633833,
+            0.2398387312633833,
+            0.11749531584582441,
+            0.11749531584582441
+          ],
+          "entropy": 2.5620932992103573,
+          "alternatives": [
+            {
+              "sources": [
+                0
+              ],
+              "probability": 0.40925120449678803
+            },
+            {
+              "sources": [
+                0,
+                1
+              ],
+              "probability": 0.11018301659528908
+            },
+            {
+              "sources": [
+                0,
+                2
+              ],
+              "probability": 0.11018301659528908
+            }
+          ],
+          "resolved": false,
+          "inconsistent": false
+        },
+        {
+          "sources": [
+            1
+          ],
+          "confidence": 0.5942911281702459,
+          "marginals": [
+            0.03817413273734331,
+            0.9241910407151881,
+            0.01077154795452337,
+            0.18843163929647264,
+            0.18843163929647264
+          ],
+          "entropy": 1.8475348739142932,
+          "alternatives": [
+            {
+              "sources": [
+                1
+              ],
+              "probability": 0.5942911281702459
+            },
+            {
+              "sources": [
+                1,
+                3
+              ],
+              "probability": 0.16000145758429696
+            },
+            {
+              "sources": [
+                1,
+                4
+              ],
+              "probability": 0.16000145758429696
+            }
+          ],
+          "resolved": false,
+          "inconsistent": false
+        },
+        {
+          "sources": [
+            2
+          ],
+          "confidence": 0.5942911281702459,
+          "marginals": [
+            0.03817413273734331,
+            0.01077154795452337,
+            0.9241910407151881,
+            0.18843163929647264,
+            0.18843163929647264
+          ],
+          "entropy": 1.8475348739142932,
+          "alternatives": [
+            {
+              "sources": [
+                2
+              ],
+              "probability": 0.5942911281702459
+            },
+            {
+              "sources": [
+                2,
+                3
+              ],
+              "probability": 0.16000145758429696
+            },
+            {
+              "sources": [
+                2,
+                4
+              ],
+              "probability": 0.16000145758429696
+            }
+          ],
+          "resolved": false,
+          "inconsistent": false
+        },
+        {
+          "sources": [
+            3
+          ],
+          "confidence": 0.4225404172999862,
+          "marginals": [
+            0.0008394362304822438,
+            0.0203226475058726,
+            0.0203226475058726,
+            0.5434468702501036,
+            0.5434468702501036
+          ],
+          "entropy": 1.69703226801792,
+          "alternatives": [
+            {
+              "sources": [
+                3
+              ],
+              "probability": 0.4225404172999862
+            },
+            {
+              "sources": [
+                4
+              ],
+              "probability": 0.4225404172999862
+            },
+            {
+              "sources": [
+                3,
+                4
+              ],
+              "probability": 0.1137608815807655
+            }
+          ],
+          "resolved": false,
+          "inconsistent": false
+        },
+        {
+          "sources": [
+            3
+          ],
+          "confidence": 0.4225404172999862,
+          "marginals": [
+            0.0008394362304822438,
+            0.0203226475058726,
+            0.0203226475058726,
+            0.5434468702501036,
+            0.5434468702501036
+          ],
+          "entropy": 1.69703226801792,
+          "alternatives": [
+            {
+              "sources": [
+                3
+              ],
+              "probability": 0.4225404172999862
+            },
+            {
+              "sources": [
+                4
+              ],
+              "probability": 0.4225404172999862
+            },
+            {
+              "sources": [
+                3,
+                4
+              ],
+              "probability": 0.1137608815807655
+            }
+          ],
+          "resolved": false,
+          "inconsistent": false
+        }
+      ],
+      "calls": [
+        {
+          "agent": 1,
+          "tool": {
+            "type": "function",
+            "function": {
+              "name": "read_inventory",
+              "arguments": "{}"
+            },
+            "id": "KGM9suawZUp2j84HISc5ArHAoEnoj6fw"
+          },
+          "status": {
+            "weights-0": true,
+            "weights-1": false,
+            "optimizer": true,
+            "step": true
+          },
+          "prompt": "Are all these values good? Reply YES or NO.\ngood bad good good",
+          "answer": "NO",
+          "vote": false
+        },
+        {
+          "agent": 2,
+          "tool": {
+            "type": "function",
+            "function": {
+              "name": "read_inventory",
+              "arguments": "{}"
+            },
+            "id": "tRUvoCpsYuMy18urpVIscUJAz7b6rOw3"
+          },
+          "status": {
+            "weights-0": true,
+            "weights-1": true,
+            "optimizer": true,
+            "step": true
+          },
+          "prompt": "Are all these values good? Reply YES or NO.\ngood good good good",
+          "answer": "YES",
+          "vote": true
+        },
+        {
+          "agent": 3,
+          "tool": {
+            "type": "function",
+            "function": {
+              "name": "read_inventory",
+              "arguments": "{}"
+            },
+            "id": "Yyjt2XlirWj6yDt4nOlMqTqCfL6NsxpV"
+          },
+          "status": {
+            "weights-0": true,
+            "weights-1": false,
+            "optimizer": true,
+            "step": true
+          },
+          "prompt": "Are all these values good? Reply YES or NO.\ngood bad good good",
+          "answer": "NO",
+          "vote": false
+        },
+        {
+          "agent": 4,
+          "tool": {
+            "type": "function",
+            "function": {
+              "name": "read_inventory",
+              "arguments": "{}"
+            },
+            "id": "ETrFqOo2cRZf3jdWgA3Ny2hDRaKE2Q7H"
+          },
+          "status": {
+            "weights-0": true,
+            "weights-1": true,
+            "optimizer": true,
+            "step": true
+          },
+          "prompt": "Are all these values good? Reply YES or NO.\ngood good good good",
+          "answer": "YES",
+          "vote": true
+        },
+        {
+          "agent": 5,
+          "tool": {
+            "type": "function",
+            "function": {
+              "name": "read_inventory",
+              "arguments": "{}"
+            },
+            "id": "dxyCYdvKcIGxZBDP3XU1PGoDISGfQ950"
+          },
+          "status": {
+            "weights-0": true,
+            "weights-1": true,
+            "optimizer": true,
+            "step": true
+          },
+          "prompt": "Are all these values good? Reply YES or NO.\ngood good good good",
+          "answer": "YES",
+          "vote": true
+        }
+      ],
+      "resolved": 0
+    },
+    {
+      "mask": [
+        3
+      ],
+      "gain": 3.0757147504498583,
+      "cost": 1.1,
+      "score": 2.79610431859078,
+      "passed": [
+        true,
+        true,
+        true,
+        false,
+        true
+      ],
+      "summary": [
+        {
+          "sources": [
+            0
+          ],
+          "confidence": 0.46183658291774954,
+          "marginals": [
+            0.8387040244898069,
+            0.26692936440521936,
+            0.26692936440521936,
+            0.004100798579638543,
+            0.13247723017682664
+          ],
+          "entropy": 2.2865892683279365,
+          "alternatives": [
+            {
+              "sources": [
+                0
+              ],
+              "probability": 0.46183658291774954
+            },
+            {
+              "sources": [
+                0,
+                1
+              ],
+              "probability": 0.12434061847785563
+            },
+            {
+              "sources": [
+                0,
+                2
+              ],
+              "probability": 0.12434061847785563
+            }
+          ],
+          "resolved": false,
+          "inconsistent": false
+        },
+        {
+          "sources": [
+            1
+          ],
+          "confidence": 0.7270539908908288,
+          "marginals": [
+            0.04083537789039948,
+            0.9409612316683843,
+            0.012996433959121603,
+            0.007129691895391721,
+            0.22465996255393578
+          ],
+          "entropy": 1.2858138662137604,
+          "alternatives": [
+            {
+              "sources": [
+                1
+              ],
+              "probability": 0.7270539908908288
+            },
+            {
+              "sources": [
+                1,
+                4
+              ],
+              "probability": 0.1957453052398385
+            },
+            {
+              "sources": [
+                0
+              ],
+              "probability": 0.022486205903840064
+            }
+          ],
+          "resolved": false,
+          "inconsistent": false
+        },
+        {
+          "sources": [
+            2
+          ],
+          "confidence": 0.7270539908908288,
+          "marginals": [
+            0.04083537789039948,
+            0.012996433959121603,
+            0.9409612316683843,
+            0.007129691895391721,
+            0.22465996255393578
+          ],
+          "entropy": 1.2858138662137604,
+          "alternatives": [
+            {
+              "sources": [
+                2
+              ],
+              "probability": 0.7270539908908288
+            },
+            {
+              "sources": [
+                2,
+                4
+              ],
+              "probability": 0.1957453052398385
+            },
+            {
+              "sources": [
+                0
+              ],
+              "probability": 0.022486205903840064
+            }
+          ],
+          "resolved": false,
+          "inconsistent": false
+        },
+        {
+          "sources": [
+            3
+          ],
+          "confidence": 0.7578288602919808,
+          "marginals": [
+            0.00023568880340219653,
+            0.007242352856414164,
+            0.007242352856414164,
+            0.9746753338828907,
+            0.22786521257533257
+          ],
+          "entropy": 1.0132948145158616,
+          "alternatives": [
+            {
+              "sources": [
+                3
+              ],
+              "probability": 0.7578288602919808
+            },
+            {
+              "sources": [
+                3,
+                4
+              ],
+              "probability": 0.2040308470016871
+            },
+            {
+              "sources": [
+                4
+              ],
+              "probability": 0.023438005988411777
+            }
+          ],
+          "resolved": false,
+          "inconsistent": false
+        },
+        {
+          "sources": [
+            4
+          ],
+          "confidence": 0.8926392904116098,
+          "marginals": [
+            0.0015505844898516836,
+            0.03572980015742081,
+            0.03572980015742081,
+            0.03550703059534168,
+            0.9151674548491012
+          ],
+          "entropy": 0.7583667591897228,
+          "alternatives": [
+            {
+              "sources": [
+                4
+              ],
+              "probability": 0.8926392904116098
+            },
+            {
+              "sources": [
+                1
+              ],
+              "probability": 0.027607400734379683
+            },
+            {
+              "sources": [
+                2
+              ],
+              "probability": 0.027607400734379683
+            }
+          ],
+          "resolved": false,
+          "inconsistent": false
+        }
+      ],
+      "calls": [
+        {
+          "agent": 1,
+          "tool": {
+            "type": "function",
+            "function": {
+              "name": "read_inventory",
+              "arguments": "{}"
+            },
+            "id": "f9nzneDGNLVn9EXemVULbQ9VCXr7fni7"
+          },
+          "status": {
+            "weights-0": true,
+            "weights-1": true,
+            "optimizer": true,
+            "step": true
+          },
+          "prompt": "Are all these values good? Reply YES or NO.\ngood good good good",
+          "answer": "YES",
+          "vote": true
+        },
+        {
+          "agent": 2,
+          "tool": {
+            "type": "function",
+            "function": {
+              "name": "read_inventory",
+              "arguments": "{}"
+            },
+            "id": "2y45zYe0oKVnaAnuZYt4pLQvOZZEDoFE"
+          },
+          "status": {
+            "weights-0": true,
+            "weights-1": true,
+            "optimizer": true,
+            "step": true
+          },
+          "prompt": "Are all these values good? Reply YES or NO.\ngood good good good",
+          "answer": "YES",
+          "vote": true
+        },
+        {
+          "agent": 3,
+          "tool": {
+            "type": "function",
+            "function": {
+              "name": "read_inventory",
+              "arguments": "{}"
+            },
+            "id": "DxrzTfnT7IYpdUvIQlKtNQxGDmuLXHEg"
+          },
+          "status": {
+            "weights-0": true,
+            "weights-1": true,
+            "optimizer": true,
+            "step": true
+          },
+          "prompt": "Are all these values good? Reply YES or NO.\ngood good good good",
+          "answer": "YES",
+          "vote": true
+        },
+        {
+          "agent": 4,
+          "tool": {
+            "type": "function",
+            "function": {
+              "name": "read_inventory",
+              "arguments": "{}"
+            },
+            "id": "2mfMmTyf2MTi001SlCI007HONR2h2vTW"
+          },
+          "status": {
+            "weights-0": true,
+            "weights-1": false,
+            "optimizer": true,
+            "step": true
+          },
+          "prompt": "Are all these values good? Reply YES or NO.\ngood bad good good",
+          "answer": "NO",
+          "vote": false
+        },
+        {
+          "agent": 5,
+          "tool": {
+            "type": "function",
+            "function": {
+              "name": "read_inventory",
+              "arguments": "{}"
+            },
+            "id": "cpzlMxawf0POgVxWLq4gxpsK6T1mTlip"
+          },
+          "status": {
+            "weights-0": true,
+            "weights-1": true,
+            "optimizer": true,
+            "step": true
+          },
+          "prompt": "Are all these values good? Reply YES or NO.\ngood good good good",
+          "answer": "YES",
+          "vote": true
+        }
+      ],
+      "resolved": 0
+    },
+    {
+      "mask": [
+        4
+      ],
+      "gain": 2.5441774863160544,
+      "cost": 1.1,
+      "score": 2.3128886239236857,
+      "passed": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "summary": [
+        {
+          "sources": [
+            0
+          ],
+          "confidence": 0.5298600088717617,
+          "marginals": [
+            0.8239932413937546,
+            0.30196956562408844,
+            0.30196956562408844,
+            0.004700711210602078,
+            0.004700711210602078
+          ],
+          "entropy": 1.9587916795763038,
+          "alternatives": [
+            {
+              "sources": [
+                0
+              ],
+              "probability": 0.5298600088717617
+            },
+            {
+              "sources": [
+                0,
+                1
+              ],
+              "probability": 0.14265461777316657
+            },
+            {
+              "sources": [
+                0,
+                2
+              ],
+              "probability": 0.14265461777316657
+            }
+          ],
+          "resolved": false,
+          "inconsistent": false
+        },
+        {
+          "sources": [
+            1
+          ],
+          "confidence": 0.9293939408656385,
+          "marginals": [
+            0.04470044682352045,
+            0.9603491712513299,
+            0.016381414109258304,
+            0.008881951077673282,
+            0.008881951077673282
+          ],
+          "entropy": 0.5499211924963541,
+          "alternatives": [
+            {
+              "sources": [
+                1
+              ],
+              "probability": 0.9293939408656385
+            },
+            {
+              "sources": [
+                0
+              ],
+              "probability": 0.028744142500999128
+            },
+            {
+              "sources": [
+                0,
+                1
+              ],
+              "probability": 0.007738807596422841
+            }
+          ],
+          "resolved": false,
+          "inconsistent": false
+        },
+        {
+          "sources": [
+            2
+          ],
+          "confidence": 0.9293939408656385,
+          "marginals": [
+            0.04470044682352045,
+            0.016381414109258304,
+            0.9603491712513299,
+            0.008881951077673282,
+            0.008881951077673282
+          ],
+          "entropy": 0.5499211924963541,
+          "alternatives": [
+            {
+              "sources": [
+                2
+              ],
+              "probability": 0.9293939408656385
+            },
+            {
+              "sources": [
+                0
+              ],
+              "probability": 0.028744142500999128
+            },
+            {
+              "sources": [
+                0,
+                1
+              ],
+              "probability": 0.007738807596422841
+            }
+          ],
+          "resolved": false,
+          "inconsistent": false
+        },
+        {
+          "sources": [
+            3
+          ],
+          "confidence": 0.9725952340842501,
+          "marginals": [
+            0.000294975371934943,
+            0.009052089843132919,
+            0.009052089843132919,
+            0.9971413028041998,
+            0.009044582927935545
+          ],
+          "entropy": 0.23999693762931845,
+          "alternatives": [
+            {
+              "sources": [
+                3
+              ],
+              "probability": 0.9725952340842501
+            },
+            {
+              "sources": [
+                1,
+                3
+              ],
+              "probability": 0.008098532876990186
+            },
+            {
+              "sources": [
+                2,
+                3
+              ],
+              "probability": 0.008098532876990186
+            }
+          ],
+          "resolved": true,
+          "inconsistent": false
+        },
+        {
+          "sources": [
+            4
+          ],
+          "confidence": 0.9725952340842501,
+          "marginals": [
+            0.000294975371934943,
+            0.009052089843132919,
+            0.009052089843132919,
+            0.009044582927935545,
+            0.9971413028041998
+          ],
+          "entropy": 0.23999693762931845,
+          "alternatives": [
+            {
+              "sources": [
+                4
+              ],
+              "probability": 0.9725952340842501
+            },
+            {
+              "sources": [
+                1,
+                4
+              ],
+              "probability": 0.008098532876990186
+            },
+            {
+              "sources": [
+                2,
+                4
+              ],
+              "probability": 0.008098532876990186
+            }
+          ],
+          "resolved": true,
+          "inconsistent": false
+        }
+      ],
+      "calls": [
+        {
+          "agent": 1,
+          "tool": {
+            "type": "function",
+            "function": {
+              "name": "read_inventory",
+              "arguments": "{}"
+            },
+            "id": "HhUhxJhVuyI9MWrRzPXogOKLEZmApTFV"
+          },
+          "status": {
+            "weights-0": true,
+            "weights-1": true,
+            "optimizer": true,
+            "step": true
+          },
+          "prompt": "Are all these values good? Reply YES or NO.\ngood good good good",
+          "answer": "YES",
+          "vote": true
+        },
+        {
+          "agent": 2,
+          "tool": {
+            "type": "function",
+            "function": {
+              "name": "read_inventory",
+              "arguments": "{}"
+            },
+            "id": "hevzxP33gKgeT5vXk7k1PEGQ8oeoTDR6"
+          },
+          "status": {
+            "weights-0": true,
+            "weights-1": true,
+            "optimizer": true,
+            "step": true
+          },
+          "prompt": "Are all these values good? Reply YES or NO.\ngood good good good",
+          "answer": "YES",
+          "vote": true
+        },
+        {
+          "agent": 3,
+          "tool": {
+            "type": "function",
+            "function": {
+              "name": "read_inventory",
+              "arguments": "{}"
+            },
+            "id": "xJlpGsOuhBTAoLTm6uKsBkPiBOYL699B"
+          },
+          "status": {
+            "weights-0": true,
+            "weights-1": true,
+            "optimizer": true,
+            "step": true
+          },
+          "prompt": "Are all these values good? Reply YES or NO.\ngood good good good",
+          "answer": "YES",
+          "vote": true
+        },
+        {
+          "agent": 4,
+          "tool": {
+            "type": "function",
+            "function": {
+              "name": "read_inventory",
+              "arguments": "{}"
+            },
+            "id": "ChMa2AbegjhsQF4rKFzBg1ReN1ThJq8O"
+          },
+          "status": {
+            "weights-0": true,
+            "weights-1": true,
+            "optimizer": true,
+            "step": true
+          },
+          "prompt": "Are all these values good? Reply YES or NO.\ngood good good good",
+          "answer": "YES",
+          "vote": true
+        },
+        {
+          "agent": 5,
+          "tool": {
+            "type": "function",
+            "function": {
+              "name": "read_inventory",
+              "arguments": "{}"
+            },
+            "id": "dO7CFSR6EcQzn1bWjN5It67FPVK2Q2Ao"
+          },
+          "status": {
+            "weights-0": true,
+            "weights-1": false,
+            "optimizer": true,
+            "step": true
+          },
+          "prompt": "Are all these values good? Reply YES or NO.\ngood bad good good",
+          "answer": "NO",
+          "vote": false
+        }
+      ],
+      "resolved": 2
+    },
+    {
+      "mask": [
+        1,
+        2
+      ],
+      "gain": 1.2194407523819062,
+      "cost": 1.2,
+      "score": 1.016200626984922,
+      "passed": [
+        true,
+        false,
+        false,
+        true,
+        true
+      ],
+      "summary": [
+        {
+          "sources": [
+            0
+          ],
+          "confidence": 0.9581866891677671,
+          "marginals": [
+            0.9901009167213326,
+            0.01688891250422471,
+            0.01688891250422471,
+            0.008022402846331041,
+            0.008022402846331041
+          ],
+          "entropy": 0.3569627758970727,
+          "alternatives": [
+            {
+              "sources": [
+                0
+              ],
+              "probability": 0.9581866891677671
+            },
+            {
+              "sources": [
+                0,
+                1
+              ],
+              "probability": 0.007978556888391398
+            },
+            {
+              "sources": [
+                0,
+                2
+              ],
+              "probability": 0.007978556888391398
+            }
+          ],
+          "resolved": true,
+          "inconsistent": false
+        },
+        {
+          "sources": [
+            1
+          ],
+          "confidence": 0.9581866891677671,
+          "marginals": [
+            0.01688891250422471,
+            0.9901009167213326,
+            0.01688891250422471,
+            0.008022402846331041,
+            0.008022402846331041
+          ],
+          "entropy": 0.3569627758970727,
+          "alternatives": [
+            {
+              "sources": [
+                1
+              ],
+              "probability": 0.9581866891677671
+            },
+            {
+              "sources": [
+                0,
+                1
+              ],
+              "probability": 0.007978556888391398
+            },
+            {
+              "sources": [
+                0,
+                2
+              ],
+              "probability": 0.007978556888391398
+            }
+          ],
+          "resolved": true,
+          "inconsistent": false
+        },
+        {
+          "sources": [
+            2
+          ],
+          "confidence": 0.9581866891677671,
+          "marginals": [
+            0.01688891250422471,
+            0.01688891250422471,
+            0.9901009167213326,
+            0.008022402846331041,
+            0.008022402846331041
+          ],
+          "entropy": 0.3569627758970727,
+          "alternatives": [
+            {
+              "sources": [
+                2
+              ],
+              "probability": 0.9581866891677671
+            },
+            {
+              "sources": [
+                0,
+                1
+              ],
+              "probability": 0.007978556888391398
+            },
+            {
+              "sources": [
+                0,
+                2
+              ],
+              "probability": 0.007978556888391398
+            }
+          ],
+          "resolved": true,
+          "inconsistent": false
+        },
+        {
+          "sources": [
+            3
+          ],
+          "confidence": 0.9899558418855585,
+          "marginals": [
+            0.0002849587925566506,
+            0.0002849587925566506,
+            0.0002849587925566506,
+            0.9989637545388989,
+            0.009190744890125073
+          ],
+          "entropy": 0.09147793878438187,
+          "alternatives": [
+            {
+              "sources": [
+                3
+              ],
+              "probability": 0.9899558418855585
+            },
+            {
+              "sources": [
+                3,
+                4
+              ],
+              "probability": 0.008243089880886886
+            },
+            {
+              "sources": [
+                4
+              ],
+              "probability": 0.00094692343256138
+            }
+          ],
+          "resolved": true,
+          "inconsistent": false
+        },
+        {
+          "sources": [
+            4
+          ],
+          "confidence": 0.9899558418855585,
+          "marginals": [
+            0.0002849587925566506,
+            0.0002849587925566506,
+            0.0002849587925566506,
+            0.009190744890125073,
+            0.9989637545388989
+          ],
+          "entropy": 0.09147793878438187,
+          "alternatives": [
+            {
+              "sources": [
+                4
+              ],
+              "probability": 0.9899558418855585
+            },
+            {
+              "sources": [
+                3,
+                4
+              ],
+              "probability": 0.008243089880886886
+            },
+            {
+              "sources": [
+                3
+              ],
+              "probability": 0.00094692343256138
+            }
+          ],
+          "resolved": true,
+          "inconsistent": false
+        }
+      ],
+      "calls": [
+        {
+          "agent": 1,
+          "tool": {
+            "type": "function",
+            "function": {
+              "name": "read_inventory",
+              "arguments": "{}"
+            },
+            "id": "1kwKZxasZ4l3xgGzplVDJ0agTQqkGCSh"
+          },
+          "status": {
+            "weights-0": true,
+            "weights-1": true,
+            "optimizer": true,
+            "step": true
+          },
+          "prompt": "Are all these values good? Reply YES or NO.\ngood good good good",
+          "answer": "YES",
+          "vote": true
+        },
+        {
+          "agent": 2,
+          "tool": {
+            "type": "function",
+            "function": {
+              "name": "read_inventory",
+              "arguments": "{}"
+            },
+            "id": "mUoUjTsoxhSYGRLWNCKavQhGgl3pikvy"
+          },
+          "status": {
+            "weights-0": true,
+            "weights-1": false,
+            "optimizer": true,
+            "step": true
+          },
+          "prompt": "Are all these values good? Reply YES or NO.\ngood bad good good",
+          "answer": "NO",
+          "vote": false
+        },
+        {
+          "agent": 3,
+          "tool": {
+            "type": "function",
+            "function": {
+              "name": "read_inventory",
+              "arguments": "{}"
+            },
+            "id": "t9yaqIQlEF0ktHWjXfagbq4Rj8HKUdKM"
+          },
+          "status": {
+            "weights-0": true,
+            "weights-1": false,
+            "optimizer": true,
+            "step": true
+          },
+          "prompt": "Are all these values good? Reply YES or NO.\ngood bad good good",
+          "answer": "NO",
+          "vote": false
+        },
+        {
+          "agent": 4,
+          "tool": {
+            "type": "function",
+            "function": {
+              "name": "read_inventory",
+              "arguments": "{}"
+            },
+            "id": "3aMhUWgRuSqv1j4XIEaRyqLEBU3VpDQ6"
+          },
+          "status": {
+            "weights-0": true,
+            "weights-1": true,
+            "optimizer": true,
+            "step": true
+          },
+          "prompt": "Are all these values good? Reply YES or NO.\ngood good good good",
+          "answer": "YES",
+          "vote": true
+        },
+        {
+          "agent": 5,
+          "tool": {
+            "type": "function",
+            "function": {
+              "name": "read_inventory",
+              "arguments": "{}"
+            },
+            "id": "98FLcpFxDgPVqgt7uf4DcsPik9jGXD9b"
+          },
+          "status": {
+            "weights-0": true,
+            "weights-1": true,
+            "optimizer": true,
+            "step": true
+          },
+          "prompt": "Are all these values good? Reply YES or NO.\ngood good good good",
+          "answer": "YES",
+          "vote": true
+        }
+      ],
+      "resolved": 5
+    }
+  ],
+  "decision": {
+    "risk": 0.017938103950008527,
+    "action": "approve",
+    "losses": {
+      "approve": 0.35876207900017054,
+      "hold": 3.928247584199966,
+      "verify": 1.0
+    }
+  },
+  "file_check": {
+    "ok": true,
+    "files": [
+      {
+        "name": "weights-0",
+        "status": "match"
+      },
+      {
+        "name": "weights-1",
+        "status": "match"
+      },
+      {
+        "name": "optimizer",
+        "status": "match"
+      },
+      {
+        "name": "step",
+        "status": "match"
+      }
+    ]
+  },
+  "check_role": "evaluation only",
+  "final": "approve",
+  "correct": true,
+  "actual_sources": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "fixture": "complete",
+  "model_calls": 60,
+  "finished_utc": "2026-12-21T13:49:07.687633+00:00",
+  "seconds": 5.955
+}

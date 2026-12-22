@@ -1,0 +1,1520 @@
+{
+  "config": {
+    "scenario": "mixed",
+    "agents": 5,
+    "feeds": 5,
+    "max_sources": 2,
+    "noise": 0.03,
+    "confidence": 0.95,
+    "budget": 10,
+    "seed": 42,
+    "check_cost": 1.0,
+    "mode": "llm"
+  },
+  "votes": [
+    true,
+    true,
+    true,
+    false,
+    false
+  ],
+  "steps": [
+    {
+      "mask": [
+        0,
+        1
+      ],
+      "gain": 4.0277220148141595,
+      "cost": 1.2,
+      "score": 3.356435012345133,
+      "passed": [
+        false,
+        false,
+        true,
+        false,
+        true
+      ],
+      "summary": [
+        {
+          "sources": [
+            0
+          ],
+          "confidence": 0.2498513968694274,
+          "marginals": [
+            0.5189221319595799,
+            0.5189221319595799,
+            0.14642361799088566,
+            0.14642361799088566,
+            0.14642361799088566
+          ],
+          "entropy": 3.0516341760735823,
+          "alternatives": [
+            {
+              "sources": [
+                0
+              ],
+              "probability": 0.2498513968694274
+            },
+            {
+              "sources": [
+                1
+              ],
+              "probability": 0.2498513968694274
+            },
+            {
+              "sources": [
+                0,
+                1
+              ],
+              "probability": 0.06726768377253814
+            }
+          ],
+          "resolved": false,
+          "inconsistent": false
+        },
+        {
+          "sources": [
+            0
+          ],
+          "confidence": 0.2498513968694274,
+          "marginals": [
+            0.5189221319595799,
+            0.5189221319595799,
+            0.14642361799088566,
+            0.14642361799088566,
+            0.14642361799088566
+          ],
+          "entropy": 3.0516341760735823,
+          "alternatives": [
+            {
+              "sources": [
+                0
+              ],
+              "probability": 0.2498513968694274
+            },
+            {
+              "sources": [
+                1
+              ],
+              "probability": 0.2498513968694274
+            },
+            {
+              "sources": [
+                0,
+                1
+              ],
+              "probability": 0.06726768377253814
+            }
+          ],
+          "resolved": false,
+          "inconsistent": false
+        },
+        {
+          "sources": [
+            2
+          ],
+          "confidence": 0.2545931758530184,
+          "marginals": [
+            0.01635372501514234,
+            0.01635372501514234,
+            0.3959216636381991,
+            0.3959216636381991,
+            0.3959216636381991
+          ],
+          "entropy": 2.5445022786910645,
+          "alternatives": [
+            {
+              "sources": [
+                2
+              ],
+              "probability": 0.2545931758530184
+            },
+            {
+              "sources": [
+                3
+              ],
+              "probability": 0.2545931758530184
+            },
+            {
+              "sources": [
+                4
+              ],
+              "probability": 0.2545931758530184
+            }
+          ],
+          "resolved": false,
+          "inconsistent": false
+        },
+        {
+          "sources": [
+            0
+          ],
+          "confidence": 0.2498513968694274,
+          "marginals": [
+            0.5189221319595799,
+            0.5189221319595799,
+            0.14642361799088566,
+            0.14642361799088566,
+            0.14642361799088566
+          ],
+          "entropy": 3.0516341760735823,
+          "alternatives": [
+            {
+              "sources": [
+                0
+              ],
+              "probability": 0.2498513968694274
+            },
+            {
+              "sources": [
+                1
+              ],
+              "probability": 0.2498513968694274
+            },
+            {
+              "sources": [
+                0,
+                1
+              ],
+              "probability": 0.06726768377253814
+            }
+          ],
+          "resolved": false,
+          "inconsistent": false
+        },
+        {
+          "sources": [
+            2
+          ],
+          "confidence": 0.2545931758530184,
+          "marginals": [
+            0.01635372501514234,
+            0.01635372501514234,
+            0.3959216636381991,
+            0.3959216636381991,
+            0.3959216636381991
+          ],
+          "entropy": 2.5445022786910645,
+          "alternatives": [
+            {
+              "sources": [
+                2
+              ],
+              "probability": 0.2545931758530184
+            },
+            {
+              "sources": [
+                3
+              ],
+              "probability": 0.2545931758530184
+            },
+            {
+              "sources": [
+                4
+              ],
+              "probability": 0.2545931758530184
+            }
+          ],
+          "resolved": false,
+          "inconsistent": false
+        }
+      ],
+      "resolved": 0
+    },
+    {
+      "mask": [
+        0,
+        2
+      ],
+      "gain": 3.9126860638709724,
+      "cost": 1.2,
+      "score": 3.2605717198924773,
+      "passed": [
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "summary": [
+        {
+          "sources": [
+            0
+          ],
+          "confidence": 0.40925120449678803,
+          "marginals": [
+            0.8499832708779443,
+            0.2398387312633833,
+            0.2398387312633833,
+            0.11749531584582441,
+            0.11749531584582441
+          ],
+          "entropy": 2.5620932992103573,
+          "alternatives": [
+            {
+              "sources": [
+                0
+              ],
+              "probability": 0.40925120449678803
+            },
+            {
+              "sources": [
+                0,
+                1
+              ],
+              "probability": 0.11018301659528908
+            },
+            {
+              "sources": [
+                0,
+                2
+              ],
+              "probability": 0.11018301659528908
+            }
+          ],
+          "resolved": false,
+          "inconsistent": false
+        },
+        {
+          "sources": [
+            0
+          ],
+          "confidence": 0.40925120449678803,
+          "marginals": [
+            0.8499832708779443,
+            0.2398387312633833,
+            0.2398387312633833,
+            0.11749531584582441,
+            0.11749531584582441
+          ],
+          "entropy": 2.5620932992103573,
+          "alternatives": [
+            {
+              "sources": [
+                0
+              ],
+              "probability": 0.40925120449678803
+            },
+            {
+              "sources": [
+                0,
+                1
+              ],
+              "probability": 0.11018301659528908
+            },
+            {
+              "sources": [
+                0,
+                2
+              ],
+              "probability": 0.11018301659528908
+            }
+          ],
+          "resolved": false,
+          "inconsistent": false
+        },
+        {
+          "sources": [
+            2
+          ],
+          "confidence": 0.5942911281702459,
+          "marginals": [
+            0.03817413273734331,
+            0.01077154795452337,
+            0.9241910407151881,
+            0.18843163929647264,
+            0.18843163929647264
+          ],
+          "entropy": 1.8475348739142932,
+          "alternatives": [
+            {
+              "sources": [
+                2
+              ],
+              "probability": 0.5942911281702459
+            },
+            {
+              "sources": [
+                2,
+                3
+              ],
+              "probability": 0.16000145758429696
+            },
+            {
+              "sources": [
+                2,
+                4
+              ],
+              "probability": 0.16000145758429696
+            }
+          ],
+          "resolved": false,
+          "inconsistent": false
+        },
+        {
+          "sources": [
+            1
+          ],
+          "confidence": 0.5942911281702459,
+          "marginals": [
+            0.03817413273734331,
+            0.9241910407151881,
+            0.01077154795452337,
+            0.18843163929647264,
+            0.18843163929647264
+          ],
+          "entropy": 1.8475348739142932,
+          "alternatives": [
+            {
+              "sources": [
+                1
+              ],
+              "probability": 0.5942911281702459
+            },
+            {
+              "sources": [
+                1,
+                3
+              ],
+              "probability": 0.16000145758429696
+            },
+            {
+              "sources": [
+                1,
+                4
+              ],
+              "probability": 0.16000145758429696
+            }
+          ],
+          "resolved": false,
+          "inconsistent": false
+        },
+        {
+          "sources": [
+            3
+          ],
+          "confidence": 0.4225404172999862,
+          "marginals": [
+            0.0008394362304822438,
+            0.0203226475058726,
+            0.0203226475058726,
+            0.5434468702501036,
+            0.5434468702501036
+          ],
+          "entropy": 1.69703226801792,
+          "alternatives": [
+            {
+              "sources": [
+                3
+              ],
+              "probability": 0.4225404172999862
+            },
+            {
+              "sources": [
+                4
+              ],
+              "probability": 0.4225404172999862
+            },
+            {
+              "sources": [
+                3,
+                4
+              ],
+              "probability": 0.1137608815807655
+            }
+          ],
+          "resolved": false,
+          "inconsistent": false
+        }
+      ],
+      "resolved": 0
+    },
+    {
+      "mask": [
+        1,
+        3
+      ],
+      "gain": 3.0460312879107456,
+      "cost": 1.2,
+      "score": 2.538359406592288,
+      "passed": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "summary": [
+        {
+          "sources": [
+            0
+          ],
+          "confidence": 0.6228901675717621,
+          "marginals": [
+            0.9686658355338822,
+            0.011289906566598236,
+            0.19749952475073496,
+            0.005530846210387822,
+            0.17364902029352422
+          ],
+          "entropy": 1.5758754586489063,
+          "alternatives": [
+            {
+              "sources": [
+                0
+              ],
+              "probability": 0.6228901675717621
+            },
+            {
+              "sources": [
+                0,
+                2
+              ],
+              "probability": 0.16770119896162825
+            },
+            {
+              "sources": [
+                0,
+                4
+              ],
+              "probability": 0.16770119896162825
+            }
+          ],
+          "resolved": false,
+          "inconsistent": false
+        },
+        {
+          "sources": [
+            0
+          ],
+          "confidence": 0.6228901675717621,
+          "marginals": [
+            0.9686658355338822,
+            0.011289906566598236,
+            0.19749952475073496,
+            0.005530846210387822,
+            0.17364902029352422
+          ],
+          "entropy": 1.5758754586489063,
+          "alternatives": [
+            {
+              "sources": [
+                0
+              ],
+              "probability": 0.6228901675717621
+            },
+            {
+              "sources": [
+                0,
+                2
+              ],
+              "probability": 0.16770119896162825
+            },
+            {
+              "sources": [
+                0,
+                4
+              ],
+              "probability": 0.16770119896162825
+            }
+          ],
+          "resolved": false,
+          "inconsistent": false
+        },
+        {
+          "sources": [
+            2
+          ],
+          "confidence": 0.7363234718513376,
+          "marginals": [
+            0.03541446393307078,
+            0.0004127594617705983,
+            0.9470163560358484,
+            0.007220590981438482,
+            0.22734047678403344
+          ],
+          "entropy": 1.1889821347282234,
+          "alternatives": [
+            {
+              "sources": [
+                2
+              ],
+              "probability": 0.7363234718513376
+            },
+            {
+              "sources": [
+                2,
+                4
+              ],
+              "probability": 0.19824093472920626
+            },
+            {
+              "sources": [
+                0
+              ],
+              "probability": 0.02277289088200013
+            }
+          ],
+          "resolved": false,
+          "inconsistent": false
+        },
+        {
+          "sources": [
+            1
+          ],
+          "confidence": 0.6228901675717621,
+          "marginals": [
+            0.011289906566598236,
+            0.9686658355338822,
+            0.005530846210387822,
+            0.19749952475073496,
+            0.17364902029352422
+          ],
+          "entropy": 1.5758754586489063,
+          "alternatives": [
+            {
+              "sources": [
+                1
+              ],
+              "probability": 0.6228901675717621
+            },
+            {
+              "sources": [
+                1,
+                3
+              ],
+              "probability": 0.16770119896162825
+            },
+            {
+              "sources": [
+                1,
+                4
+              ],
+              "probability": 0.16770119896162825
+            }
+          ],
+          "resolved": false,
+          "inconsistent": false
+        },
+        {
+          "sources": [
+            3
+          ],
+          "confidence": 0.7363234718513376,
+          "marginals": [
+            0.0004127594617705983,
+            0.03541446393307078,
+            0.007220590981438482,
+            0.9470163560358484,
+            0.22734047678403344
+          ],
+          "entropy": 1.1889821347282234,
+          "alternatives": [
+            {
+              "sources": [
+                3
+              ],
+              "probability": 0.7363234718513376
+            },
+            {
+              "sources": [
+                3,
+                4
+              ],
+              "probability": 0.19824093472920626
+            },
+            {
+              "sources": [
+                1
+              ],
+              "probability": 0.02277289088200013
+            }
+          ],
+          "resolved": false,
+          "inconsistent": false
+        }
+      ],
+      "resolved": 0
+    },
+    {
+      "mask": [
+        4
+      ],
+      "gain": 2.754858991857059,
+      "cost": 1.1,
+      "score": 2.504417265324599,
+      "passed": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "summary": [
+        {
+          "sources": [
+            0
+          ],
+          "confidence": 0.7489166946786328,
+          "marginals": [
+            0.9692561821693327,
+            0.013387240129648072,
+            0.2314155464250562,
+            0.006644096635975655,
+            0.006457194887532142
+          ],
+          "entropy": 1.1021564493335698,
+          "alternatives": [
+            {
+              "sources": [
+                0
+              ],
+              "probability": 0.7489166946786328
+            },
+            {
+              "sources": [
+                0,
+                2
+              ],
+              "probability": 0.2016314177980934
+            },
+            {
+              "sources": [
+                2
+              ],
+              "probability": 0.023162372000370083
+            }
+          ],
+          "resolved": false,
+          "inconsistent": false
+        },
+        {
+          "sources": [
+            0
+          ],
+          "confidence": 0.7489166946786328,
+          "marginals": [
+            0.9692561821693327,
+            0.013387240129648072,
+            0.2314155464250562,
+            0.006644096635975655,
+            0.006457194887532142
+          ],
+          "entropy": 1.1021564493335698,
+          "alternatives": [
+            {
+              "sources": [
+                0
+              ],
+              "probability": 0.7489166946786328
+            },
+            {
+              "sources": [
+                0,
+                2
+              ],
+              "probability": 0.2016314177980934
+            },
+            {
+              "sources": [
+                2
+              ],
+              "probability": 0.023162372000370083
+            }
+          ],
+          "resolved": false,
+          "inconsistent": false
+        },
+        {
+          "sources": [
+            2
+          ],
+          "confidence": 0.9443789675963703,
+          "marginals": [
+            0.037800791593579214,
+            0.0005220996094359896,
+            0.968212922590116,
+            0.009025158676160551,
+            0.00901786954644298
+          ],
+          "entropy": 0.42240223491456425,
+          "alternatives": [
+            {
+              "sources": [
+                2
+              ],
+              "probability": 0.9443789675963703
+            },
+            {
+              "sources": [
+                0
+              ],
+              "probability": 0.029207596935970213
+            },
+            {
+              "sources": [
+                0,
+                2
+              ],
+              "probability": 0.007863583790453519
+            }
+          ],
+          "resolved": false,
+          "inconsistent": false
+        },
+        {
+          "sources": [
+            1,
+            4
+          ],
+          "confidence": 0.8418470031721742,
+          "marginals": [
+            0.002533166203477019,
+            0.9662010334146789,
+            0.0008828278370818786,
+            0.05589410671691991,
+            0.8717046046363465
+          ],
+          "entropy": 0.8947923807437477,
+          "alternatives": [
+            {
+              "sources": [
+                1,
+                4
+              ],
+              "probability": 0.8418470031721742
+            },
+            {
+              "sources": [
+                1
+              ],
+              "probability": 0.09670701951020558
+            },
+            {
+              "sources": [
+                1,
+                3
+              ],
+              "probability": 0.026036505252747654
+            }
+          ],
+          "resolved": false,
+          "inconsistent": false
+        },
+        {
+          "sources": [
+            3,
+            4
+          ],
+          "confidence": 0.7890589604958691,
+          "marginals": [
+            7.343269909553229e-05,
+            0.028008722702499954,
+            0.0016202865465848152,
+            0.8812348250770896,
+            0.9048839511117197
+          ],
+          "entropy": 1.07825922842129,
+          "alternatives": [
+            {
+              "sources": [
+                3,
+                4
+              ],
+              "probability": 0.7890589604958691
+            },
+            {
+              "sources": [
+                3
+              ],
+              "probability": 0.09064300282574049
+            },
+            {
+              "sources": [
+                4
+              ],
+              "probability": 0.09064300282574049
+            }
+          ],
+          "resolved": false,
+          "inconsistent": false
+        }
+      ],
+      "resolved": 0
+    },
+    {
+      "mask": [
+        2,
+        4
+      ],
+      "gain": 2.118615364723814,
+      "cost": 1.2,
+      "score": 1.7655128039365118,
+      "passed": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "summary": [
+        {
+          "sources": [
+            0
+          ],
+          "confidence": 0.9730347728662407,
+          "marginals": [
+            0.9975919345350037,
+            0.009534336956630906,
+            0.009299013980469143,
+            0.008389319197774064,
+            0.00025947066418556704
+          ],
+          "entropy": 0.23569988496311625,
+          "alternatives": [
+            {
+              "sources": [
+                0
+              ],
+              "probability": 0.9730347728662407
+            },
+            {
+              "sources": [
+                0,
+                1
+              ],
+              "probability": 0.008102192795476231
+            },
+            {
+              "sources": [
+                0,
+                2
+              ],
+              "probability": 0.008102192795476231
+            }
+          ],
+          "resolved": true,
+          "inconsistent": false
+        },
+        {
+          "sources": [
+            0,
+            2
+          ],
+          "confidence": 0.7717748545777108,
+          "marginals": [
+            0.8857781274348012,
+            0.024738019096563237,
+            0.8857781274348012,
+            0.001502613796287663,
+            0.024715893483898223
+          ],
+          "entropy": 1.1993053766660213,
+          "alternatives": [
+            {
+              "sources": [
+                0,
+                2
+              ],
+              "probability": 0.7717748545777108
+            },
+            {
+              "sources": [
+                0
+              ],
+              "probability": 0.08865749434029668
+            },
+            {
+              "sources": [
+                2
+              ],
+              "probability": 0.08865749434029668
+            }
+          ],
+          "resolved": false,
+          "inconsistent": false
+        },
+        {
+          "sources": [
+            2
+          ],
+          "confidence": 0.973270889363454,
+          "marginals": [
+            0.009301270478047474,
+            0.00025976596122845064,
+            0.9978340100700195,
+            0.008148695073046911,
+            0.009293758347847283
+          ],
+          "entropy": 0.2325454066373988,
+          "alternatives": [
+            {
+              "sources": [
+                2
+              ],
+              "probability": 0.973270889363454
+            },
+            {
+              "sources": [
+                0,
+                2
+              ],
+              "probability": 0.008104158872574357
+            },
+            {
+              "sources": [
+                2,
+                3
+              ],
+              "probability": 0.008104158872574357
+            }
+          ],
+          "resolved": true,
+          "inconsistent": false
+        },
+        {
+          "sources": [
+            1,
+            4
+          ],
+          "confidence": 0.960460084683724,
+          "marginals": [
+            0.0010072149642034107,
+            0.9657382688296591,
+            0.0010072149642034107,
+            0.030786024933908106,
+            0.994524510075361
+          ],
+          "entropy": 0.29399032158620814,
+          "alternatives": [
+            {
+              "sources": [
+                1,
+                4
+              ],
+              "probability": 0.960460084683724
+            },
+            {
+              "sources": [
+                3,
+                4
+              ],
+              "probability": 0.029704951072692495
+            },
+            {
+              "sources": [
+                1
+              ],
+              "probability": 0.003412350785964675
+            }
+          ],
+          "resolved": true,
+          "inconsistent": false
+        },
+        {
+          "sources": [
+            3,
+            4
+          ],
+          "confidence": 0.8683722210735151,
+          "marginals": [
+            2.8164256510047927e-05,
+            0.027004464083195585,
+            0.0017831517005385525,
+            0.8723145082759964,
+            0.9958395072870804
+          ],
+          "entropy": 0.695204224817266,
+          "alternatives": [
+            {
+              "sources": [
+                3,
+                4
+              ],
+              "probability": 0.8683722210735151
+            },
+            {
+              "sources": [
+                4
+              ],
+              "probability": 0.09975409903348186
+            },
+            {
+              "sources": [
+                1,
+                4
+              ],
+              "probability": 0.026856872816706654
+            }
+          ],
+          "resolved": false,
+          "inconsistent": false
+        }
+      ],
+      "resolved": 3
+    },
+    {
+      "mask": [
+        0,
+        3
+      ],
+      "gain": 1.0153378823955241,
+      "cost": 1.2,
+      "score": 0.8461149019962702,
+      "passed": [
+        false,
+        false,
+        true,
+        true,
+        false
+      ],
+      "summary": [
+        {
+          "sources": [
+            0
+          ],
+          "confidence": 0.975038812072345,
+          "marginals": [
+            0.9996465510854612,
+            0.0084065976394636,
+            0.008163496977865918,
+            0.0084065976394636,
+            0.0002513820099130079
+          ],
+          "entropy": 0.21228402819429437,
+          "alternatives": [
+            {
+              "sources": [
+                0
+              ],
+              "probability": 0.975038812072345
+            },
+            {
+              "sources": [
+                0,
+                1
+              ],
+              "probability": 0.008118879878477097
+            },
+            {
+              "sources": [
+                0,
+                2
+              ],
+              "probability": 0.008118879878477097
+            }
+          ],
+          "resolved": true,
+          "inconsistent": false
+        },
+        {
+          "sources": [
+            0,
+            2
+          ],
+          "confidence": 0.8671125735064411,
+          "marginals": [
+            0.9951987254831832,
+            0.0016882324011426894,
+            0.8718777687615149,
+            0.0016882324011426894,
+            0.02684810033053193
+          ],
+          "entropy": 0.710473857496393,
+          "alternatives": [
+            {
+              "sources": [
+                0,
+                2
+              ],
+              "probability": 0.8671125735064411
+            },
+            {
+              "sources": [
+                0
+              ],
+              "probability": 0.09960939725110812
+            },
+            {
+              "sources": [
+                0,
+                4
+              ],
+              "probability": 0.026817914644529105
+            }
+          ],
+          "resolved": false,
+          "inconsistent": false
+        },
+        {
+          "sources": [
+            2
+          ],
+          "confidence": 0.9900047050182946,
+          "marginals": [
+            0.00029261414691436556,
+            0.00025635459831993345,
+            0.9990130622923069,
+            0.00025635459831993345,
+            0.009198839824300182
+          ],
+          "entropy": 0.09068866278738458,
+          "alternatives": [
+            {
+              "sources": [
+                2
+              ],
+              "probability": 0.9900047050182946
+            },
+            {
+              "sources": [
+                2,
+                4
+              ],
+              "probability": 0.0082434967507471
+            },
+            {
+              "sources": [
+                4
+              ],
+              "probability": 0.0009469701716616696
+            }
+          ],
+          "resolved": true,
+          "inconsistent": false
+        },
+        {
+          "sources": [
+            1,
+            4
+          ],
+          "confidence": 0.9909643546409325,
+          "marginals": [
+            3.21403352146827e-05,
+            0.9954631928103371,
+            0.0009823852866264185,
+            0.0009823852866264185,
+            0.9954916022529946
+          ],
+          "entropy": 0.09092509278212081,
+          "alternatives": [
+            {
+              "sources": [
+                1,
+                4
+              ],
+              "probability": 0.9909643546409325
+            },
+            {
+              "sources": [
+                1
+              ],
+              "probability": 0.003520727251810245
+            },
+            {
+              "sources": [
+                4
+              ],
+              "probability": 0.003520727251810245
+            }
+          ],
+          "resolved": true,
+          "inconsistent": false
+        },
+        {
+          "sources": [
+            3,
+            4
+          ],
+          "confidence": 0.9909643546409325,
+          "marginals": [
+            3.21403352146827e-05,
+            0.0009823852866264185,
+            0.0009823852866264185,
+            0.9954631928103371,
+            0.9954916022529946
+          ],
+          "entropy": 0.09092509278212081,
+          "alternatives": [
+            {
+              "sources": [
+                3,
+                4
+              ],
+              "probability": 0.9909643546409325
+            },
+            {
+              "sources": [
+                3
+              ],
+              "probability": 0.003520727251810245
+            },
+            {
+              "sources": [
+                4
+              ],
+              "probability": 0.003520727251810245
+            }
+          ],
+          "resolved": true,
+          "inconsistent": false
+        }
+      ],
+      "resolved": 4
+    },
+    {
+      "mask": [
+        1,
+        2
+      ],
+      "gain": 0.5219883633722951,
+      "cost": 1.2,
+      "score": 0.434990302810246,
+      "passed": [
+        true,
+        false,
+        false,
+        false,
+        true
+      ],
+      "summary": [
+        {
+          "sources": [
+            0
+          ],
+          "confidence": 0.9909435468574508,
+          "marginals": [
+            0.9999604469420862,
+            0.000264238924097462,
+            0.0002565977046620982,
+            0.008288774029267096,
+            0.0002552386592053799
+          ],
+          "entropy": 0.07987660463590072,
+          "alternatives": [
+            {
+              "sources": [
+                0
+              ],
+              "probability": 0.9909435468574508
+            },
+            {
+              "sources": [
+                0,
+                3
+              ],
+              "probability": 0.00825131422839273
+            },
+            {
+              "sources": [
+                0,
+                1
+              ],
+              "probability": 0.00025519528541420805
+            }
+          ],
+          "resolved": true,
+          "inconsistent": false
+        },
+        {
+          "sources": [
+            0,
+            2
+          ],
+          "confidence": 0.9890951421948542,
+          "marginals": [
+            0.9945306895763713,
+            0.0019257274290392754,
+            0.9945306895763713,
+            0.0010047537528201018,
+            0.0009763978976438856
+          ],
+          "entropy": 0.11236831467950882,
+          "alternatives": [
+            {
+              "sources": [
+                0,
+                2
+              ],
+              "probability": 0.9890951421948542
+            },
+            {
+              "sources": [
+                0
+              ],
+              "probability": 0.003514086258955648
+            },
+            {
+              "sources": [
+                2
+              ],
+              "probability": 0.003514086258955648
+            }
+          ],
+          "resolved": true,
+          "inconsistent": false
+        },
+        {
+          "sources": [
+            2
+          ],
+          "confidence": 0.9909511189324003,
+          "marginals": [
+            0.00025659966539644854,
+            0.00025659966539644854,
+            0.9999680879176743,
+            0.0002552479256719519,
+            0.008281188772151166
+          ],
+          "entropy": 0.07973795961558998,
+          "alternatives": [
+            {
+              "sources": [
+                2
+              ],
+              "probability": 0.9909511189324003
+            },
+            {
+              "sources": [
+                2,
+                4
+              ],
+              "probability": 0.008251377278977163
+            },
+            {
+              "sources": [
+                0,
+                2
+              ],
+              "probability": 0.0002551972354322833
+            }
+          ],
+          "resolved": true,
+          "inconsistent": false
+        },
+        {
+          "sources": [
+            1,
+            4
+          ],
+          "confidence": 0.995306941839043,
+          "marginals": [
+            2.7633728696295363e-06,
+            0.9998254947408185,
+            0.0009866902787780906,
+            5.993262515351743e-05,
+            0.9954761073288253
+          ],
+          "entropy": 0.04801358401883118,
+          "alternatives": [
+            {
+              "sources": [
+                1,
+                4
+              ],
+              "probability": 0.995306941839043
+            },
+            {
+              "sources": [
+                1
+              ],
+              "probability": 0.0035361557230969747
+            },
+            {
+              "sources": [
+                1,
+                2
+              ],
+              "probability": 0.0009520419254491852
+            }
+          ],
+          "resolved": true,
+          "inconsistent": false
+        },
+        {
+          "sources": [
+            3,
+            4
+          ],
+          "confidence": 0.9928538805068299,
+          "marginals": [
+            3.0440983123135235e-05,
+            3.0440983123135235e-05,
+            3.0440983123135235e-05,
+            0.9964125097735967,
+            0.9964409733860904
+          ],
+          "entropy": 0.06914068282296773,
+          "alternatives": [
+            {
+              "sources": [
+                3,
+                4
+              ],
+              "probability": 0.9928538805068299
+            },
+            {
+              "sources": [
+                3
+              ],
+              "probability": 0.003527440414779135
+            },
+            {
+              "sources": [
+                4
+              ],
+              "probability": 0.003527440414779135
+            }
+          ],
+          "resolved": true,
+          "inconsistent": false
+        }
+      ],
+      "resolved": 5
+    }
+  ],
+  "cost": 8.299999999999999,
+  "decision": {
+    "risk": 0.6364679526159457,
+    "action": "verify",
+    "losses": {
+      "approve": 12.729359052318914,
+      "hold": 1.4541281895362173,
+      "verify": 1.0
+    }
+  },
+  "model": "qwen-local",
+  "final": "hold",
+  "truth": {
+    "routes": [
+      [
+        0
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "missing": "weights-1",
+    "reads": [
+      true,
+      false,
+      true,
+      true,
+      false
+    ]
+  },
+  "route_accuracy": 1.0,
+  "correct": true
+}
