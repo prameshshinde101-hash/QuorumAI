@@ -20,7 +20,7 @@ cd QuorumAI
 python3 app.py serve --open
 ```
 
-On Windows, use `py -3` in place of `python3`. The dashboard opens at [127.0.0.1:8765](http://127.0.0.1:8765/). If the port is in use, add `--port 0` to pick a free one. Press **Ctrl+C** in the terminal to stop the server.
+On Windows, use `py -3` in place of `python3`.  Press **Ctrl+C** in the terminal to stop the server.
 
 **Just want the demo?** Download the [source ZIP](https://github.com/prameshshinde101-hash/QuorumAI/archive/refs/heads/main.zip), extract it and open `Walkthrough.html` in your browser. The recording is embedded in the file.
 
