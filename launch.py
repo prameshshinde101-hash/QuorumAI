@@ -59,7 +59,10 @@ def local_model(stack):
         or not hasattr(tarfile, "data_filter")
     ):
         return None
-    location = ROOT / ".runtime"
+    # When launched in the project, open .runtime relative to the current
+    # directory. macOS can grant access here without granting read access
+    # to every ancestor (for example, the user's Documents folder).
+    location = (Path() if Path.cwd() == ROOT else ROOT) / ".runtime"
     if location.is_symlink() or not location.is_dir():
         return None
     print("Checking the local model and runtime...", flush=True)

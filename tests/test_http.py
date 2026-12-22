@@ -215,6 +215,28 @@ class LauncherTests(unittest.TestCase):
             unpack.assert_not_called()
             start.assert_not_called()
 
+    def test_launcher_can_verify_from_the_current_project_directory(self):
+        # macOS may allow access to the project without allowing directory
+        # handles on its ancestors. The launcher must still check both hashes.
+        with (
+            ExitStack() as stack,
+            patch.object(launch, "ROOT", Path.cwd()),
+            patch.object(launch.sys, "platform", "darwin"),
+            patch.object(launch.platform, "machine", return_value="arm64"),
+            patch.object(launch.tarfile, "data_filter", create=True),
+            patch.object(Path, "is_symlink", return_value=False),
+            patch.object(Path, "is_dir", return_value=True),
+            patch.object(launch, "check_files", return_value={"ok": False}) as verify,
+            patch.object(launch.tarfile, "open") as unpack,
+            patch("builtins.print"),
+        ):
+            self.assertIsNone(launch.local_model(stack))
+            verify.assert_called_once_with(
+                Path(".runtime"),
+                {"qwen.gguf": launch.MODEL_SHA, "llama.tar.gz": launch.RUNTIME_SHA},
+            )
+            unpack.assert_not_called()
+
     def test_busy_port_falls_back_to_own_server(self):
         server = MagicMock(server_port=56789)
         with (
