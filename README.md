@@ -57,6 +57,7 @@ python3 -B -m unittest discover -s tests -v
 
 ## What the benchmark measures
 
+
 Across **500 simulated cases**, adaptive probing identified **2,483 of 2,500** agents’ exact source sets with an average of **6.03 probes** per case. These are simulator results. Direct verification is assumed perfect in this comparison.
 
 | Policy | Direct checks | False approvals | False holds |
